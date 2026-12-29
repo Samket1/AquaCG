@@ -1,0 +1,18 @@
+# Build output (generated when you compile — never push this to GitHub)
+build/
+*.exe
+*.obj
+*.o
+*.a
+
+# Editor local settings (personal to your PC)
+.vscode/
+
+# External libraries (downloaded with git clone, like node_modules)
+third_party/
+
+# Local group study notes (kept private, not pushed to GitHub)
+AquaCG_Group_Notes.pdf
+# folders
+third_party/
+
